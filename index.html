@@ -517,6 +517,18 @@
     font-variant-numeric: tabular-nums;
   }
 
+  /* ---------- Site visit summary ---------- */
+  article.card.svc { cursor: default; border-top-color: var(--cat-4); }
+  article.card.svc:hover { box-shadow: 0 1px 2px var(--shadow); transform: none; }
+  .sv-pill {
+    flex: none; font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+    letter-spacing: 0.06em; padding: 4px 9px; border-radius: 999px;
+    border: 1px solid var(--gridline); color: var(--text-muted); white-space: nowrap;
+  }
+  .sv-pill.stale { border-color: var(--cat-4); color: var(--cat-4); }
+  .sv-issues { font-variant-numeric: tabular-nums; }
+  .sv-issues .sv-dim { color: var(--text-muted); }
+
   /* ---------- Footer ---------- */
   footer { margin-top: 70px; padding-top: 26px; border-top: 1px solid var(--gridline); }
   .foot-links { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -709,6 +721,60 @@
       <div class="stat"><div class="stat-value">2,008</div><div class="stat-label">Highrise units tracked</div></div>
       <div class="stat"><div class="stat-value">316</div><div class="stat-label">Landed units tracked</div></div>
     </div>
+
+    <!-- Site Visits -->
+    <section>
+      <div class="cat-head">
+        <span class="cat-num">SV</span>
+        <span class="cat-dot" style="background: var(--cat-4);"></span>
+        <span class="cat-name">Site Visits</span>
+        <span class="cat-rule"></span>
+        <span class="cat-meta">3 projects · 12 open<span class="cat-loc"> · 3 stale &gt; 45d</span></span>
+      </div>
+      <div class="cards">
+
+        <article class="card svc">
+          <div class="card-top">
+            <div>
+              <p class="card-name">Saffron</p>
+              <p class="card-owner">Continum Builder · SAFFRON-2026-004</p>
+            </div>
+            <span class="sv-pill stale">203d stale</span>
+          </div>
+          <div class="field"><span class="field-label">Latest visit</span><span class="field-value">10 May 2026</span></div>
+          <div class="field"><span class="field-label">Open issues</span><span class="field-value sv-issues">3 <span class="sv-dim">· H3 M0 L0</span></span></div>
+          <div class="field"><span class="field-label">Visits to date</span><span class="field-value">4</span></div>
+        </article>
+
+        <article class="card svc">
+          <div class="card-top">
+            <div>
+              <p class="card-name">Elmina ER5</p>
+              <p class="card-owner">Contractor unset · ER5-2026-001</p>
+            </div>
+            <span class="sv-pill stale">195d stale</span>
+          </div>
+          <div class="field"><span class="field-label">Latest visit</span><span class="field-value">18 May 2026</span></div>
+          <div class="field"><span class="field-label">Open issues</span><span class="field-value sv-issues">5 <span class="sv-dim">· H0 M3 L2</span></span></div>
+          <div class="field"><span class="field-label">Visits to date</span><span class="field-value">1</span></div>
+        </article>
+
+        <article class="card svc">
+          <div class="card-top">
+            <div>
+              <p class="card-name">Zig</p>
+              <p class="card-owner">Kerjaya Prospek · ZIG-2026-007</p>
+            </div>
+            <span class="sv-pill stale">152d stale</span>
+          </div>
+          <div class="field"><span class="field-label">Latest visit</span><span class="field-value">30 Jun 2026</span></div>
+          <div class="field"><span class="field-label">Open issues</span><span class="field-value sv-issues">4 <span class="sv-dim">· H0 M4 L0</span></span></div>
+          <div class="field"><span class="field-label">Visits to date</span><span class="field-value">7</span></div>
+        </article>
+
+      </div>
+      <p class="src-note">Latest visit per project, taken from the site visit reports. Board data regenerated 29 Nov 2026; projects without a visit report are not listed. Cards show issues recorded on the latest report only.</p>
+    </section>
 
     <!-- Landed -->
     <section>
